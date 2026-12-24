@@ -1,69 +1,64 @@
 <div align="center">
 
-<img src="./assets/panda-header.svg" width="100%" alt="Panda — Yassine Bistaine, full-stack web and mobile developer" />
+<img src="./assets/panda-motion.gif" width="100%" alt="Yassine Bistaine — Full-stack developer, web and mobile, cloud deployment. Animated developer interface." />
 
-# Hey, I'm Yassine 👋
+**Software development · Web & mobile applications · Cloud deployment**
 
-**Full-Stack Developer · Web & Mobile · Cloud Deployment**
-
-[![Laravel](https://img.shields.io/badge/Laravel-161e24?style=for-the-badge&logo=laravel&logoColor=ff5b63)](https://laravel.com/)
-[![React](https://img.shields.io/badge/React-161e24?style=for-the-badge&logo=react&logoColor=61dafb)](https://react.dev/)
-[![PHP](https://img.shields.io/badge/PHP-161e24?style=for-the-badge&logo=php&logoColor=a5b4fc)](https://www.php.net/)
-[![MySQL](https://img.shields.io/badge/MySQL-161e24?style=for-the-badge&logo=mysql&logoColor=67e8f9)](https://www.mysql.com/)
-[![cPanel](https://img.shields.io/badge/cPanel-161e24?style=for-the-badge&logo=cpanel&logoColor=fb923c)](https://cpanel.net/)
-
-**From idea to a deployed product.**  
-Morocco · Open to freelance projects and technical collaborations
+`AVAILABLE FOR FREELANCE WORK` &nbsp; | &nbsp; `MOROCCO`
 
 </div>
 
-## 🐼 About me
+---
 
-I’m a full-stack developer who enjoys building practical digital products, from responsive frontends and REST APIs to database-backed business applications. I work with web and mobile technologies and handle deployment through cPanel and cloud hosting.
+## 01 / About
 
-My focus is clean, maintainable software that solves a real problem.
+I'm Yassine Bistaine, a full-stack developer building digital products from initial concept to deployment. I develop responsive web applications, REST APIs, booking platforms, dashboards and business systems, with experience in cPanel and cloud hosting.
 
-## 🛠️ What I work with
+I care about clean architecture, practical features and reliable software.
 
-| Area | Technologies & skills |
+## 02 / Technical stack
+
+| Layer | Technologies |
 | :--- | :--- |
-| **Frontend** | React.js · JavaScript · HTML5 · CSS3 · Responsive UI |
-| **Backend** | Laravel · PHP · Node.js · REST APIs · Authentication |
-| **Databases** | MySQL · Relational data modeling |
-| **Hosting & Deployment** | cPanel · Cloud hosting · Git · GitHub |
-| **Areas of interest** | Booking systems · E-commerce · Dashboards · AI-powered applications |
+| **Frontend** | `React.js` `JavaScript` `HTML5` `CSS3` |
+| **Backend** | `Laravel` `PHP` `Node.js` `REST APIs` |
+| **Data** | `MySQL` `Relational data modeling` |
+| **Deployment** | `cPanel` `Cloud hosting` `Git` `GitHub` |
+| **Focus** | Booking systems, e-commerce, business applications, AI-powered software |
 
-## 🚀 Selected professional & private projects
+## 03 / Selected projects
 
-> These projects have private source code. I showcase only their public names and non-confidential details.
+**Professional and private projects**
 
-| Project | Contribution / status |
+| Project | Work / status |
 | :--- | :--- |
-| **[GoDarna](https://godarna.com/)** | Accommodation booking platform — contributed to backend development, user accounts and booking workflows. |
-| **Master Groupe Ventures** | Private web project. |
-| **Tasko** | Private project · Launch planned. |
-| **Hotel Sahara Line** | Private project · Launch planned. |
-| **Syerli** | Co-developed an event and guest management application with Laravel and React. |
+| **[GoDarna](https://godarna.com/)** | Accommodation booking platform. Contributed to the backend, user accounts and booking workflows. |
+| **Master Groupe Ventures** | Private web development project. |
+| **Tasko** | Private project — upcoming launch. |
+| **Hotel Sahara Line** | Private project — upcoming launch. |
+| **Syerli** | Event and guest management application co-developed with Laravel and React. |
 
-## 💻 Explore my public work
+Private source code is not shared here.
 
-| Project | About |
+## 04 / Public repositories
+
+| Repository | Overview |
 | :--- | :--- |
-| [**Developer portfolio**](https://github.com/panda-creat-png/Yassine-Developer-Portfolio) | Personal portfolio of projects and skills, built with HTML, CSS and JavaScript. |
-| [**Archive management**](https://github.com/panda-creat-png/gestion-archive) | Laravel and MySQL document management system, with a [React frontend](https://github.com/panda-creat-png/front-gestion-archive). |
-| [**Mini Store**](https://github.com/panda-creat-png/mini-store) | React e-commerce frontend with a dynamic shopping cart. |
-| [**Trading Performance**](https://github.com/panda-creat-png/trading-performance) | PHP/MySQL dashboard for tracking and visualizing trading performance. |
-| [**QuantMind AI**](https://github.com/panda-creat-png/algorithmic-trading-sentiment-engine) | Research project for quantitative backtesting and news sentiment analysis using FastAPI, React and Python. Paper trading only. |
-| [**FraudGraph**](https://github.com/panda-creat-png/FraudGraph-Graph-Neural-Network-Fraud-Detection-Platform) | Experimental graph neural network fraud-risk monitoring project with a FastAPI service and dashboard. |
+| [Developer Portfolio](https://github.com/panda-creat-png/Yassine-Developer-Portfolio) | Personal portfolio built with HTML, CSS and JavaScript. |
+| [Archive Management](https://github.com/panda-creat-png/gestion-archive) | Laravel/MySQL document management system and [React frontend](https://github.com/panda-creat-png/front-gestion-archive). |
+| [Mini Store](https://github.com/panda-creat-png/mini-store) | React store with product browsing and cart functionality. |
+| [Trading Performance](https://github.com/panda-creat-png/trading-performance) | PHP/MySQL application for visualizing trading performance. |
+| [QuantMind AI](https://github.com/panda-creat-png/algorithmic-trading-sentiment-engine) | Python, FastAPI and React research platform for sentiment analysis and simulated backtesting. |
+| [FraudGraph](https://github.com/panda-creat-png/FraudGraph-Graph-Neural-Network-Fraud-Detection-Platform) | Experimental machine-learning and graph-based fraud-risk monitoring platform. |
 
-## 🤝 Let's build something
-
-I'm available for freelance work on **custom websites, full-stack applications, APIs, booking systems and deployment**.
+---
 
 <div align="center">
 
-[**Explore my repositories →**](https://github.com/panda-creat-png?tab=repositories)  
+**BUILD. SHIP. DEPLOY.**
 
-`PANDA / BUILD · SHIP · DEPLOY`
+Available for freelance websites, applications, APIs and custom digital solutions.
+
+[Explore all repositories](https://github.com/panda-creat-png?tab=repositories)
 
 </div>
